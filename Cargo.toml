@@ -1,6 +1,6 @@
 [package]
 name = "format-indonesia"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "MIT"
 description = "Zero-dependency Indonesian format validators: NPWP 16 digit, NIK structure, mobile numbers, and rupiah terbilang (number to words)."

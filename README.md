@@ -10,7 +10,7 @@ nomor HP, dan terbilang rupiah — satu binary, nol dependensi.**
 [![CI](https://github.com/ezargg64-lgtm/format-indonesia/actions/workflows/ci.yml/badge.svg)](https://github.com/ezargg64-lgtm/format-indonesia/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-24B3A7.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-zero--dependency-0E4440.svg)](Cargo.toml)
-[![Version](https://img.shields.io/badge/version-0.1.0-F2AA31.svg)](Cargo.toml)
+[![Version](https://img.shields.io/badge/version-0.1.1-F2AA31.svg)](Cargo.toml)
 
 </div>
 
@@ -60,7 +60,7 @@ git clone https://github.com/ezargg64-lgtm/format-indonesia
 node format-indonesia/npm/bin/formatid.js terbilang 150000
 ```
 
-Binary release diterbitkan workflow
+Binary release tersedia di [GitHub Releases](https://github.com/ezargg64-lgtm/format-indonesia/releases) dan diterbitkan workflow
 [`.github/workflows/release.yml`](.github/workflows/release.yml) setiap
 tag `v*` (Linux x86_64, macOS x86_64/arm64, Windows x86_64) lengkap
 dengan `SHA256SUMS`. Setelah paket npm terpublish, perintahnya menjadi
