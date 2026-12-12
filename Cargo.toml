@@ -1,0 +1,18 @@
+[package]
+name = "format-indonesia"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-dependency Indonesian format validators: NPWP 16 digit, NIK structure, mobile numbers, and rupiah terbilang (number to words)."
+repository = "https://github.com/ezargg64-lgtm/format-indonesia"
+
+[[bin]]
+name = "formatid"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
