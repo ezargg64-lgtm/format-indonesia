@@ -1,0 +1,11 @@
+{
+  "name": "formatid",
+  "version": "0.1.0",
+  "description": "Indonesian format validators: NPWP, NIK structure, mobile numbers, rupiah terbilang. Downloads the native binary from GitHub Releases.",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/ezargg64-lgtm/format-indonesia" },
+  "bin": { "formatid": "bin/formatid.js" },
+  "files": ["bin/formatid.js", "README.md"],
+  "engines": { "node": ">=18" },
+  "keywords": ["indonesia", "npwp", "nik", "terbilang", "validator", "cli"]
+}

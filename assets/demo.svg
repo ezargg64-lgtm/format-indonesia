@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 384" role="img" aria-label="formatid terminal demo">
+  <rect width="860" height="384" rx="16" fill="#0A0A0B"/>
+  <circle cx="34" cy="34" r="8" fill="#F2AA31"/><circle cx="62" cy="34" r="8" fill="#24B3A7"/><circle cx="90" cy="34" r="8" fill="#7CB3AE"/>
+  <text x="430" y="40" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#7CB3AE">formatid</text>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19">
+    <text x="36" y="92" fill="#F2AA31">$</text><text x="62" y="92" fill="#FFFFFF">formatid terbilang 150000</text>
+    <text x="36" y="124" fill="#B7E4DE">Seratus lima puluh ribu rupiah</text>
+    <text x="36" y="168" fill="#F2AA31">$</text><text x="62" y="168" fill="#FFFFFF">formatid mobile 0812-3456-7890</text>
+    <text x="36" y="200" fill="#B7E4DE">OK   +6281234567890</text>
+    <text x="36" y="244" fill="#F2AA31">$</text><text x="62" y="244" fill="#FFFFFF">formatid nik 3201015708450002</text>
+    <text x="36" y="276" fill="#B7E4DE">OK   NIK structure (province 32, born 17-08-45, female)</text>
+    <text x="36" y="320" fill="#F2AA31">$</text><text x="62" y="320" fill="#FFFFFF">formatid npwp 12.345.678.9-012.3456</text>
+    <text x="36" y="352" fill="#B7E4DE">OK   NPWP 16-digit structure</text>
+  </g>
+</svg>

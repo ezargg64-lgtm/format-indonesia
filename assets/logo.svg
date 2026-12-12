@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="formatid logo">
+  <rect width="128" height="128" rx="28" fill="#0E4440"/>
+  <rect x="30" y="24" width="68" height="80" rx="10" fill="none" stroke="#24B3A7" stroke-width="7"/>
+  <path d="M44 48h40M44 64h26" stroke="#7CB3AE" stroke-width="7" stroke-linecap="round"/>
+  <path d="M44 86l10 10 22-24" fill="none" stroke="#F2AA31" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
